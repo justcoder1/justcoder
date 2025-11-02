@@ -52,7 +52,7 @@
 
 .coursesCard:hover {
 	box-shadow: 0 0 20px 10px rgba(0, 0, 0, 0.15);
-	transform: rotate(1deg);
+	transform: scale(1.025);
 }
 
 .flexControl2 {
